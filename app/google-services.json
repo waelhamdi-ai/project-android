@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "717757553901",
+    "project_id": "sportzonetunisia",
+    "storage_bucket": "sportzonetunisia.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:717757553901:android:cc234e669eab28bda600e4",
+        "android_client_info": {
+          "package_name": "com.example.sportzonetunisia"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "717757553901-i21skdsuj02chr8ff7s139lcodi87lsi.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sportzonetunisia",
+            "certificate_hash": "92c35e7414d08a98738477db4c3d65f5a340a6fb"
+          }
+        },
+        {
+          "client_id": "717757553901-5934582gouk3bdc31ffduj6sacu3guat.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlT9IQ24MJ9RZXZ_vXowk0Su8RrGa0y6s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "717757553901-5934582gouk3bdc31ffduj6sacu3guat.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

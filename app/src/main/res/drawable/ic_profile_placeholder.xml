@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+    <!-- Background circle -->
+    <path
+        android:fillColor="#E8F5E9"
+        android:pathData="M48,48m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0" />
+    <!-- Person head -->
+    <path
+        android:fillColor="#00C853"
+        android:pathData="M48,24a12,12 0,1 1,0 24a12,12 0,1 1,0 -24z" />
+    <!-- Person body -->
+    <path
+        android:fillColor="#00C853"
+        android:pathData="M28,68c0,-11.05 8.95,-20 20,-20s20,8.95 20,20" />
+</vector>

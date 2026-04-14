@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="150dp"
+    android:viewportWidth="150"
+    android:viewportHeight="150">
+    <!-- Empty state illustration: a stadium silhouette -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M75,20 C100,20 120,40 120,65 L120,110 L30,110 L30,65 C30,40 50,20 75,20 Z"/>
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M50,70 L100,70 L100,95 L50,95 Z"/>
+    <path
+        android:fillColor="#F5F5F5"
+        android:pathData="M65,80 L85,80 L85,95 L65,95 Z"/>
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M72,50 L78,50 L78,65 L72,65 Z"/>
+</vector>
